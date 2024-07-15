@@ -17,21 +17,21 @@ To use this library, you need to add the S4W.js file and define some CSS classes
 
 Here is how to include the S4W.js file
 
-`
+```
 <script src="src/S4W.js"></script>
-`
+```
 
 The source code includes the shortcuts4web.css file that has some classes you can personalize for your project. 
 
-`
+```
 <link rel="stylesheet" href="css/shortcuts4web.css">
-`
+```
 
 Next, add a button with an id attribute:
 
-`
+```
 <button id="btnSayHello" onclick="alert('Hello!')">Say Hello</button>
-`
+```
 
 Here is how this simple button looks like:
 
@@ -39,7 +39,7 @@ Here is how this simple button looks like:
 
 Add the next JavaScript code to your project:
 
-`
+```
 
 <script>
         window.onload = (()=>{
@@ -54,7 +54,7 @@ Add the next JavaScript code to your project:
         }
 </script>
 
-` 
+``` 
 
 You can start using the S4W library after the window.onload event was fired.
 
@@ -82,9 +82,9 @@ This is the main class of the library, it allows add shortcuts and assign action
 ### S4W.setActive(active: boolean)
 By default, the library is disabled, in that condition the library can be configurated with shortcuts but does not catch the keyboard shortcuts. If you want to enable you must execute
 
-`
+```
 S4W.setActive(true);
-`
+```
 
 You can enable/disable the library at convenience
 
