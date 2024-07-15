@@ -69,8 +69,7 @@ The library includes examples you can see to learn how to use it.
 
 The user can show the list of shortcuts by pressing Ctrl + Shift + L (configurable).
 
-Next, you will be able to see detailed information about the classes, functions and interfaces you need to use this library.
-
+Below, you can see detailed information about the classes, interfaces and functions that make up the library, although in general it will not be necessary to know it in such depth.
 
 # S4W class reference
 
