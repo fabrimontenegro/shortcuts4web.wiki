@@ -191,7 +191,7 @@ Assigns the key combination to show the tooltips, default is Ctrl + Shift + K
 For example, if you want to assign Ctrl + Shift + U key combination, you can execute:
 S4W. setKeyCombinationForTooltips ({code:'KeyU', ctrlKey:true, shiftKey: true})
 
-### Show the list of shortcuts on web
+## Show the list of shortcuts on web
 This library can show the list of shortcuts by calling S4W.showShortcutList() or the user can do it by pressing Ctrl + Shift + L (configurable). This feature can be disabled (default is enabled).
 
 ### public static S4W.showShortcutList()
