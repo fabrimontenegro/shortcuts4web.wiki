@@ -228,7 +228,7 @@ interface IKeyCombination{
 }
 ```
 
-You can obtain the code of the key you want in the following useful link: https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/
+You can get the code of the key you want in the following useful link: https://www.freecodecamp.org/news/javascript-keycode-list-keypress-event-key-codes/
 In the S4W library key combinations are used to assign a keyboard shortcuts to actions.
 
 
