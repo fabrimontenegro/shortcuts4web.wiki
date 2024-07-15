@@ -67,7 +67,7 @@ Also, the user can show tooltips of the shortcuts on the elements inline on your
 
 The library includes examples you can see to learn how to use it.
 
-The user can show the list of shortcuts by pressing Ctrl + Shift + L (configurable). 
+The user can show the list of shortcuts by pressing Ctrl + Shift + L (configurable).
 
 Next, you will be able to see detailed information about the classes, functions and interfaces you need to use this library.
 
