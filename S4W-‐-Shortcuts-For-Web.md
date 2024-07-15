@@ -183,8 +183,7 @@ public static defaultTooltipsOffsetX = 3;
 public static defaultTooltipsOffsetY = -3
 ```
 
-To define the tooltip position on each HTML Element see [#HTMLElementReference.tooltipOptions(tooltipPosition: number, tooltipOffsetX: number = 0, tooltipOffsetY: number = 0)|outline](https://github.com/fabrimontenegro/shortcuts4web/wiki/S4W-%E2%80%90-Shortcuts-For-Web/_edit#HTMLElementReference.tooltipOptions(tooltipPosition:%20number,%20tooltipOffsetX:%20number%20=%200,%20tooltipOffsetY:%20number%20=%200)|outline)
-
+To define the tooltip position on each HTML Element see the HTMLElementReference.tooltipOptions function
 
 ### public static S4W.setKeyCombinationForTooltips(keyCombination:IKeyCombination)
 Assigns the key combination to show the tooltips, default is Ctrl + Shift + K
