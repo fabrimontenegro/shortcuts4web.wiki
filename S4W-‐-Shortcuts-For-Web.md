@@ -72,12 +72,20 @@ The user can show the list of shortcuts by pressing Ctrl + Shift + L (configurab
 Next, you will be able to see detailed information about the classes, functions and interfaces you need to use this library.
 
 
-## S4W class reference
+# S4W class reference
+
+This is the main class of the library, it allows add shortcuts and assign actions to them, create reference to elements, show tooltips, etc.
 
 
+## Enable/disable library
 
+### S4W.setActive(active: boolean)
+By default, the library is disabled, in that condition the library can be configurated with shortcuts but does not catch the keyboard shortcuts. If you want to enable you must execute
 
+`
+S4W.setActive(true);
+`
 
-
+You can enable/disable the library at convenience
 
 
