@@ -89,3 +89,41 @@ S4W.setActive(true);
 You can enable/disable the library at convenience
 
 
+### S4W.getActive():boolean
+returns true if the library is active
+
+
+## HTML Elements functions
+Next, you can see different functions to make reference to elements, the simplest es elementByObject that can create a reference to an existing HTMLElement. This library was thought to access elements that couldn’t exist when you add the shortcut that is why there are others functions
+
+
+### S4W.elementByObject(element: HTMLElement): HTMLElementReference
+Creates a reference to an HtmlElement, this can be the only function to reference objects you need.
+Example:
+
+```
+S4W.elementByObject(document.getElementById("btnSayHello"))
+```
+
+### S4W.elementById(idHtmlElement: string, doc?: Document): HTMLElementReference
+Creates a reference to an element by id and document (optional), the second parameter is useful if the element is in an iframe.
+
+This function doesn’t make the reference to the element until the user press the keyboard shortcuts, this could be useful if the element doesn’t exist at the moment you define the shortcut.
+
+
+### S4W.elementByQuerySelector(strQuerySelector: string, doc?: Document): HTMLElementReference
+Creates a reference to an element by query selector string and document (optional), the second parameter is useful if the element is in an iframe.
+The query selector string can be any you could use in the document.querySelector(str) function
+This function doesn’t make the reference to the element until the user press the keyboard shortcuts, this could be useful if the element doesn’t exist at the moment you define the shortcut.
+
+### S4W.elementByTextEquals(strTextEquals: string, doc?: Document): HTMLElementReference
+Creates a reference to an element by text that is the same and document (optional), the second parameter is useful if the element is in an iframe.
+If there are more than one element with the same text, the reference will point only to the first in the DOM
+This function doesn’t make the reference to the element until the user press the keyboard shortcuts, this could be useful if the element doesn’t exist at the moment you define the shortcut.
+
+### S4W.elementByTextContains(strTextContains: string, doc: Document = null): HTMLElementReference
+Create a reference to an element which text contains the specified, the second parameter (document) is useful if the element is in an iframe.
+If there are more than one element which match, the reference will point only to the first in the DOM
+This function doesn’t make the reference to the element until the user press the keyboard shortcuts, this could be useful if the element doesn’t exist at the moment you define the shortcut.
+
+
