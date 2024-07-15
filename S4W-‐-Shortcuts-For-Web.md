@@ -9,7 +9,7 @@ Some features are:
 * Developed in TypeScript, generated Javascript file also included
 * Allows add and remove shortcuts in runtime
 * You can enable/disable at convenience the library, default is disabled
-* Allows you to get an array of shortcuts so you can show it to users
+* Allows you to get an array of shortcuts so you can show it to users in a custom way
 * Allows show to user the list of shortcuts on a popup
 
 # Getting started
