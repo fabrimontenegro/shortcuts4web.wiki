@@ -276,7 +276,7 @@ S4W.addShortcut({code:'KeyF', ctrlKey:true, shiftKey: true}, 'Focus on a text ar
 This function set an attribute of an HTML element, can be the class attribute, the checked status, the backgroundColor, etc.
 
 ### public addSetValueHTMLElement(elementRef: HTMLElementReference, value)
-This function set a value attribute of an HTML Element, it is a particular case of [#public addSetAttributeHTMLElement(elementRef: HTMLElementReference, qualifiedName, value)](https://github.com/fabrimontenegro/shortcuts4web/wiki/S4W-%E2%80%90-Shortcuts-For-Web/_edit#_public_addSetAttributeHTMLElement(e)
+This function set a value attribute of an HTML Element, it is a particular case of addSetAttributeHTMLElement(elementRef: HTMLElementReference, qualifiedName, value)
 
 ### public addSetInnerTextElement(elementRef: HTMLElementReference, innerText: string)
 Assigns the inner text of an HTML Element.
