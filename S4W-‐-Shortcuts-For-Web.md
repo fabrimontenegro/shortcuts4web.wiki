@@ -293,7 +293,7 @@ S4W.addShortcut({code:'KeyA', ctrlKey:true, shiftKey: true}, 'Click sub menu abo
 
 ### public addCustomActionOnElement(elementRef: HTMLElementReference, fnOnElement: Function)
 This function adds a custom JavaScript function associated with an HTML Element.
-When the user shows the tooltips the key combination will be showed on the HTML Element, this is de difference with the [#public addCustomAction(fn: Function)](https://github.com/fabrimontenegro/shortcuts4web/wiki/S4W-%E2%80%90-Shortcuts-For-Web/_edit#_public_addCustomAction(fn:_Function)
+When the user shows the tooltips the key combination will be showed on the HTML Element, this is de difference with the addCustomAction function
 
 ### public addCustomAction(fn: Function)
 Add a custom JavaScript function to the shortcut.
