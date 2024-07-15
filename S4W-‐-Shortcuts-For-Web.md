@@ -114,16 +114,76 @@ This function doesn’t make the reference to the element until the user press t
 ### S4W.elementByQuerySelector(strQuerySelector: string, doc?: Document): HTMLElementReference
 Creates a reference to an element by query selector string and document (optional), the second parameter is useful if the element is in an iframe.
 The query selector string can be any you could use in the document.querySelector(str) function
+
 This function doesn’t make the reference to the element until the user press the keyboard shortcuts, this could be useful if the element doesn’t exist at the moment you define the shortcut.
 
 ### S4W.elementByTextEquals(strTextEquals: string, doc?: Document): HTMLElementReference
 Creates a reference to an element by text that is the same and document (optional), the second parameter is useful if the element is in an iframe.
+
 If there are more than one element with the same text, the reference will point only to the first in the DOM
 This function doesn’t make the reference to the element until the user press the keyboard shortcuts, this could be useful if the element doesn’t exist at the moment you define the shortcut.
 
 ### S4W.elementByTextContains(strTextContains: string, doc: Document = null): HTMLElementReference
 Create a reference to an element which text contains the specified, the second parameter (document) is useful if the element is in an iframe.
+
 If there are more than one element which match, the reference will point only to the first in the DOM
 This function doesn’t make the reference to the element until the user press the keyboard shortcuts, this could be useful if the element doesn’t exist at the moment you define the shortcut.
+
+### HTMLElementReference.tooltipOptions(tooltipPosition: number, tooltipOffsetX: number = 0, tooltipOffsetY: number = 0)
+This function can be applied to any HTMLElementReference and allows change de default position an offset of the tooltip shown on the HTML Element.
+The default position is at bottom of the element:
+
+![imagen](https://github.com/user-attachments/assets/3db0162d-ba0b-41a5-abbc-8a33b0d4f150)
+
+You can change the position by calling tooltipOptions, for example, in the follwing tooltipOptions functions sets the position of the shortcut at right with a offset of -3 px from the right edge of the element (x offset) and 4 px from the top edge (y offset):
+
+```
+S4W.addShortcut({code:'KeyR', ctrlKey:true, shiftKey: true}, 'Click button Tooltip right')
+	.addClickHTMLElement(S4W.elementById('btnTooltipRight').tooltipOptions(S4W_TOOLTIP_RIGHT, -3, 4));
+```
+
+![imagen](https://github.com/user-attachments/assets/7f336008-bea6-43cc-9020-6c63808f8579)
+
+## Add/remove shortcuts functions
+
+### S4W.addShortcut(keyCombination: IKeyCombination, name: string): S4WShortcut
+
+Adds a new shortcut.
+Params:
+keyCombination: IKeyCombination – the key combination to the shortcut, for example Ctrl + F is {ctrlKey:true, shiftKey:true, code:”KeyF”}.
+
+Note that not every key combination is convenient because they could be used by the brower or the operating system, for example you can define a shortcut with the Ctrl + N in S4W, but this is used to create a new window in the Chrome browser. It is recommended to use a long key combination, for example it is preferable to use Ctrl + Shift + U instead of Ctrl + U.
+
+### S4W.removeShortcut(shortcut: S4WShortcut)
+This function removes a previously added shortcut
+
+## Show Tooltips on elements attributes and functions
+
+### public static S4W.showTooltips(){
+Show the tooltips on the elements, this is an example showing tooltips on a button:
+
+![imagen](https://github.com/user-attachments/assets/99d1a70f-3534-4a06-b9cf-da0153e6e063)
+
+The style of the tooltip is customizable by css
+
+Developer can make an explicit call to this function or the user can do it by pressing Ctrl+Shift+K (this key combination is configurable)
+
+### public static S4W.removeTooltips()
+Remove the shown tooltips.
+
+### public static S4W.defaultTooltipsOffsetX and S4W.defaultTooltipsOffsetY attributes
+These attributes can be replaced to indicate how many pixels the tooltip will offset from de bottom and left position on the HTML Element.
+To the following  example, the default offsets values of x and y where changed:
+
+![imagen](https://github.com/user-attachments/assets/5f884202-f24c-4ee3-84da-b75ce45eed82)
+
+Default values are:
+```
+public static defaultTooltipsOffsetX = 3;
+public static defaultTooltipsOffsetY = -3
+```
+
+To define the tooltip position on each HTML Element see [#HTMLElementReference.tooltipOptions(tooltipPosition: number, tooltipOffsetX: number = 0, tooltipOffsetY: number = 0)|outline](https://github.com/fabrimontenegro/shortcuts4web/wiki/S4W-%E2%80%90-Shortcuts-For-Web/_edit#HTMLElementReference.tooltipOptions(tooltipPosition:%20number,%20tooltipOffsetX:%20number%20=%200,%20tooltipOffsetY:%20number%20=%200)|outline)
+
 
 
