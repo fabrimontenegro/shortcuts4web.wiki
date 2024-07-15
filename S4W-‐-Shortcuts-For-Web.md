@@ -2,7 +2,8 @@
 
 S4W – Shortcuts For Web is a small library which allows you to easily add keyboard shortcuts to your web and shows the shortcuts on HTML Element inline.
 The main purpose of it is any web developer can add keyboard shortcuts that can make simple actions like click on a button, focus on a textarea, assign value to a input text. But also, it even allows you to create custom JavaScript actions or execute a sequence of actions.
-Some features:
+
+Some features are:
 * There are not library dependencies
 * Visual tooltips customizable by CSS classes and JavaScript
 * Developed in TypeScript, generated Javascript file also included
