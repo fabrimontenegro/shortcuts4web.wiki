@@ -21,7 +21,7 @@ Here is how to include the S4W.js file
 <script src="src/S4W.js"></script>
 ```
 
-The source code includes the shortcuts4web.css file that has some classes you can personalize for your project. 
+The source code includes the shortcuts4web.css file that has some classes you can personalize for your project:
 
 ```
 <link rel="stylesheet" href="css/shortcuts4web.css">
