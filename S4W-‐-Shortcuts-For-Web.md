@@ -13,7 +13,7 @@ Some features are:
 
 # Getting started
 
-To use this library, you need to add the S4W.js file and define some CSS classes.
+To use this library, you need to add the S4W.js file and use some CSS classes.
 
 Here is how to include the S4W.js file
 
